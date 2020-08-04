@@ -1,0 +1,49 @@
+Welcome to the PPT wiki!
+
+This project aims to create a Rock Paper Scissors bot that will play agains a human through the Terminal inteface.
+
+Rock paper scissors (also known by other permutations such as scissors paper rock, scissors paper stone or ro-sham-bo) is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock" (a closed fist), "paper" (a flat hand), and "scissors" (a fist with the index finger and middle finger extended, forming a V). "Scissors" is identical to the two-fingered V sign (also indicating "victory" or "peace") except that it is pointed horizontally instead of being held upright in the air. A simultaneous, zero-sum game, it has only two possible outcomes: a draw, or a win for one player and a loss for the other.
+
+A player who decides to play rock will beat another player who has chosen scissors ("rock crushes scissors" or sometimes "blunts scissors"[1]), but will lose to one who has played paper ("paper covers rock"); a play of paper will lose to a play of scissors ("scissors cuts paper"). If both players choose the same shape, the game is tied and is usually immediately replayed to break the tie. The type of game originated in China and spread with increased contact with East Asia, while developing different variants in signs over time. Other names for the game in the English-speaking world include roshambo and other orderings of the three items, with "rock" sometimes being called "stone".[2][3][4]
+
+Rock paper scissors is often used as a fair choosing method between two people, similar to coin flipping, drawing straws, or throwing dice in order to settle a dispute or make an unbiased group decision. Unlike truly random selection methods, however, rock paper scissors can be played with a degree of skill by recognizing and exploiting non-random behavior in opponents.[5][6]
+
+
+ 
+Origins
+The first known mention of the game was in the book Wuzazu [zh] by the Chinese Ming-dynasty writer Xie Zhaozhi [zh] (fl. c. 1600), who wrote that the game dated back to the time of the Chinese Han dynasty (206 BCE – 220 CE).[7] In the book, the game was called shoushiling. Li Rihua's book Note of Liuyanzhai also mentions this game, calling it shoushiling (t. 手勢令; s. 手势令), huozhitou (t. 豁指頭; s. 豁指头), or huaquan (划拳).
+
+
+Mushi-ken, the earliest Japanese sansukumi-ken game (1809). From left to right: slug (namekuji), frog (kawazu) and snake (hebi).
+Throughout Japanese history there are frequent references to sansukumi-ken, meaning ken (fist) games where "the three who are afraid of one another" (i.e. A beats B, B beats C, and C beats A).[8] This type of game originated in China before being imported to Japan and subsequently also becoming popular among the Japanese.[8]
+
+The earliest Japanese sansukumi-ken game was known as mushi-ken (虫拳), which was imported directly from China.[8][9] In mushi-ken the "frog" (represented by the thumb) triumphs over the "slug" (represented by the little finger), which, in turn prevails over the "snake" (represented by the index finger), which triumphs over the "frog".[8] Although this game was imported from China the Japanese version differs in the animals represented. In adopting the game, the original Chinese characters for the poisonous centipede (蜈蜙) were apparently confused with the characters for the slug (蛞蝓).[9] The most popular sansukumi-ken game in Japan was kitsune-ken (狐拳). In the game, a supernatural fox called a kitsune (狐) defeats the village head, the village head (庄屋) defeats the hunter, and the hunter (猟師) defeats the fox. Kitsune-ken, unlike mushi-ken or rock–paper–scissors, is played by making gestures with both hands.[10]
+
+
+Kitsune-ken was a popular Japanese rock paper scissors variant. From left to right: The hunter (ryōshi), village head (shōya) and fox (kitsune).
+Today, the best-known sansukumi-ken is called jan-ken (じゃんけん),[9] which is a variation of the Chinese games introduced in the 17th century.[11] Jan-ken uses the rock, paper, and scissors signs[8] and is the game that the modern version of rock paper scissors derives from directly.[9] Hand-games using gestures to represent the three conflicting elements of rock, paper, and scissors have been most common since the modern version of the game was created in the late 19th century, between the Edo and Meiji periods.[12]
+
+Spread beyond East Asia
+By the early 20th century, rock paper scissors had spread beyond East Asia, especially through increased Japanese contact with the west.[13] Its English-language name is therefore taken from a translation of the names of the three Japanese hand-gestures for rock, paper and scissors:[14] elsewhere in East Asia the open-palm gesture represents "cloth" rather than "paper".[15] The shape of the scissors is also adopted from the Japanese style.[14]
+
+A 1921 article about cricket in the Sydney Morning Herald described "stone, scissors, and paper" as a "Teutonic method of drawing lots", which the writer "came across when travelling on the Continent once".[16] Another article, from the same year, in the Washington Herald described it as a method of "Chinese gambling".[17] In Britain in 1924 it was described in a letter to The Times as a hand game, possibly of Mediterranean origin, called "zhot".[18] A reader then wrote in to say that the game "zhot" referred to was evidently Jan-ken-pon, which she had often seen played throughout Japan.[19] Although at this date the game appears to have been new enough to British readers to need explaining, the appearance by 1927 of a popular thriller with the title Scissors Cut Paper,[20] followed by Stone Blunts Scissors (1929), suggests it quickly became popular.
+
+In 1927 La Vie au patronage, a children's magazine in France, described it in detail,[21] referring to it as a "jeu japonais" ("Japanese game"). Its French name, "Chi-fou-mi", is based on the Old Japanese words for "one, two, three" ("hi, fu, mi").
+
+A 1932 New York Times article on the Tokyo rush hour describes the rules of the game for the benefit of American readers, suggesting it was not at that time widely known in the U.S.[22] The 1933 edition of the Compton's Pictured Encyclopedia described it as a common method of settling disputes between children in its article on Japan; the name was given as "John Kem Po" and the article pointedly asserted, "This is such a good way of deciding an argument that American boys and girls might like to practice it too."[23]
+
+Strategies
+
+Children in Laos playing rock paper scissors
+
+Children in Myanmar playing rock paper scissors
+It is impossible to gain an advantage over a truly random opponent. However, by exploiting the psychological weaknesses of inherently non-random opponents, it is possible to gain a significant advantage.[24][25] Indeed, human players tend to be non-random.[25][26] As a result, there have been programming competitions for algorithms that play rock paper scissors.[24][27][28]
+
+During tournaments, players often prepare their sequence of three gestures prior to the tournament's commencement.[29][30] Some tournament players employ tactics to confuse or trick the other player into making an illegal move,[clarification needed] resulting in a loss. One such tactic is to shout the name of one move before throwing another, in order to misdirect and confuse their opponent.[clarification needed]
+
+The "rock" move, in particular, is notable in that it is typically represented by a closed fist—often identical to the fist made by players during the initial countdown. If a player is attempting to beat their opponent based on quickly reading their hand gesture as the players are making their moves, it is possible to determine if the opponent is about to throw "rock" based on their lack of hand movement, as both "scissors" and "paper" require the player to reposition their hand. This can likewise be used to deceive an anticipating opponent by keeping one's fist closed until the last possible moment, leading them to believe that you are about to throw "rock".
+
+Algorithms
+As a consequence of rock paper scissors programming contests, many strong algorithms have emerged.[24][27][28] For example, Iocaine Powder, which won the First International RoShamBo Programming Competition in 1999,[27] uses a heuristically designed compilation of strategies.[31] For each strategy it employs, it also has six metastrategies which defeat second-guessing, triple-guessing, as well as second-guessing the opponent, and so on. The optimal strategy or metastrategy is chosen based on past performance. The main strategies it employs are history matching, frequency analysis, and random guessing. Its strongest strategy, history matching, searches for a sequence in the past that matches the last few moves in order to predict the next move of the algorithm. In frequency analysis, the program simply identifies the most frequently played move. The random guess is a fallback method that is used to prevent a devastating loss in the event that the other strategies fail. More than ten years later, the top performing strategies on an ongoing rock–paper–scissors programming competition similarly use metastrategies. However, there have been some innovations, such as using multiple history matching schemes that each match a different aspect of the history – for example, the opponent's moves, the program's own moves, or a combination of both.[32] There have also been other algorithms based on Markov chains.[33]
+
+In 2012, researchers from the Ishikawa Watanabe Laboratory at the University of Tokyo created a robot hand that can play rock paper scissors with a 100% win rate against a human opponent. Using a high-speed camera the robot recognizes within one millisecond which shape the human hand is making, then produces the corresponding winning shape.[34][35]
